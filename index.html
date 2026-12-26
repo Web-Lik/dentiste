@@ -1,0 +1,709 @@
+<!doctype html>
+<html lang="fr" dir="ltr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Clinique Dentaire Nour — Fès | Soins dentaires, urgences le jour même</title>
+  <meta id="metaDesc" name="description" content="Clinique Dentaire Nour à Fès : Dr Salma Bennani, soins dentaires pour toute la famille, urgences le jour même et devis écrit avant tout soin. Simulateur de sourire en ligne." />
+  <meta name="theme-color" content="#0f4a46" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Clinique Dentaire Nour" />
+  <meta property="og:title" content="Clinique Dentaire Nour — Fès | La première visite ne fait pas mal" />
+  <meta property="og:description" content="Urgences le jour même, devis écrit avant tout soin, simulateur de sourire dans votre navigateur. Clinique dentaire à Fès, Maroc (site de démonstration)." />
+  <meta property="og:locale" content="fr_MA" />
+  <meta property="og:locale:alternate" content="ar_MA" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230f4a46'/%3E%3Cpath d='M32 17c-5-3.6-13.5-4-15.4 2.4-1.8 6.2 1.2 10.6 3.4 14.8 2 3.6 2 10.8 5 10.8 3 0 3-6.6 7-6.6s4 6.6 7 6.6c3 0 3-7.2 5-10.8 2.2-4.2 5.2-8.6 3.4-14.8C45.5 13 37 13.4 32 17Z' fill='%23fbf7ee'/%3E%3Ccircle cx='46' cy='19' r='4' fill='%23d99b7e'/%3E%3C/svg%3E" />
+  <link rel="preload" href="/fonts/fraunces-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/fonts/instrument-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <script>
+    // Langue et sens avant le premier rendu : la préférence enregistrée, sinon la langue du navigateur.
+    (function () {
+      var root = document.documentElement;
+      var lang = 'fr';
+      try {
+        var saved = localStorage.getItem('nour-lang');
+        if (saved === 'ar' || saved === 'fr') lang = saved;
+        else if ((navigator.language || '').toLowerCase().indexOf('ar') === 0) lang = 'ar';
+      } catch (e) {}
+      root.lang = lang;
+      root.dir = lang === 'ar' ? 'rtl' : 'ltr';
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip" href="#contenu" data-fr="Aller au contenu" data-ar="انتقل إلى المحتوى">Aller au contenu</a>
+
+  <!-- ===================================================== EN-TÊTE -->
+  <header class="site-header" id="entete">
+    <div class="site-header__inner container">
+      <a class="brand" href="#top" aria-label="Clinique Dentaire Nour, retour en haut de page" data-fr-aria="Clinique Dentaire Nour, retour en haut de page" data-ar-aria="عيادة النور لطب الأسنان، العودة إلى أعلى الصفحة">
+        <span class="brand__word" dir="ltr">Nour<span class="brand__dot" aria-hidden="true"></span></span>
+        <span class="brand__sub" data-fr="Clinique dentaire · Fès" data-ar="عيادة أسنان · فاس">Clinique dentaire · Fès</span>
+      </a>
+
+      <nav class="nav" aria-label="Navigation principale" data-fr-aria="Navigation principale" data-ar-aria="التنقل الرئيسي">
+        <a href="#soins" data-fr="Soins" data-ar="العلاجات">Soins</a>
+        <a href="#sourire" data-fr="Sourire" data-ar="ابتسامتك">Sourire</a>
+        <a href="#clinique" data-fr="La clinique" data-ar="العيادة">La clinique</a>
+        <a href="#infos" data-fr="Infos" data-ar="معلومات">Infos</a>
+        <a href="#rendez-vous" data-fr="Contact" data-ar="الاتصال">Contact</a>
+      </nav>
+
+      <div class="header__actions">
+        <div class="lang" role="group" aria-label="Langue" data-fr-aria="Langue" data-ar-aria="اللغة">
+          <button type="button" data-lang="fr" aria-pressed="true" lang="fr">FR</button>
+          <button type="button" data-lang="ar" aria-pressed="false" lang="ar">AR</button>
+        </div>
+        <a class="header__phone" href="tel:+212600000000" aria-label="Appeler la clinique au +212 600 000 000" data-fr-aria="Appeler la clinique au +212 600 000 000" data-ar-aria="اتصل بالعيادة على الرقم 212600000000+">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6.4 3.8h3.1l1.6 4.1-2 1.4a11.4 11.4 0 0 0 5.6 5.6l1.4-2 4.1 1.6v3.1a2 2 0 0 1-2.2 2A15 15 0 0 1 4.4 6a2 2 0 0 1 2-2.2Z"/></svg>
+          <span class="header__phone-num" dir="ltr">+212 600 000 000</span>
+        </a>
+        <a class="btn btn--clay header__cta" href="#rendez-vous" data-fr="Prendre rendez-vous" data-ar="احجز موعدك">Prendre rendez-vous</a>
+        <button class="menu-btn" type="button" id="menuBtn" aria-expanded="false" aria-controls="menu">
+          <span class="menu-btn__bars" aria-hidden="true"><i></i><i></i></span>
+          <span class="visually-hidden" data-fr="Menu" data-ar="القائمة">Menu</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Menu mobile (sous l'en-tête, qui reste accessible) -->
+  <div class="menu" id="menu" hidden>
+    <nav class="menu__nav" aria-label="Navigation mobile" data-fr-aria="Navigation mobile" data-ar-aria="تنقل الهاتف">
+      <a href="#soins" data-fr="Soins" data-ar="العلاجات">Soins</a>
+      <a href="#sourire" data-fr="Sourire" data-ar="ابتسامتك">Sourire</a>
+      <a href="#clinique" data-fr="La clinique" data-ar="العيادة">La clinique</a>
+      <a href="#infos" data-fr="Infos" data-ar="معلومات">Infos</a>
+      <a href="#rendez-vous" data-fr="Contact" data-ar="الاتصال">Contact</a>
+    </nav>
+    <a class="btn btn--teal menu__cta" href="#rendez-vous" data-fr="Prendre rendez-vous" data-ar="احجز موعدك">Prendre rendez-vous</a>
+    <a class="menu__phone" href="tel:+212600000000"><span data-fr="Appeler la clinique" data-ar="اتصل بالعيادة">Appeler la clinique</span> <span dir="ltr">+212 600 000 000</span></a>
+    <p class="menu__hours" data-fr="Lun – Ven : 09:00 – 19:00 · Sam : 09:00 – 14:00" data-ar="الاثنين – الجمعة: 09:00 – 19:00 · السبت: 09:00 – 14:00">Lun – Ven : 09:00 – 19:00 · Sam : 09:00 – 14:00</p>
+  </div>
+
+  <main id="contenu">
+    <!-- ===================================================== HERO -->
+    <section class="hero" id="top" aria-labelledby="heroTitle">
+      <div class="hero__media">
+        <img
+          class="hero__img"
+          src="/images/clinique-reception-1248.webp"
+          srcset="/images/clinique-reception-800.webp 800w, /images/clinique-reception-1248.webp 1248w"
+          sizes="100vw"
+          width="1248"
+          height="832"
+          fetchpriority="high"
+          decoding="async"
+          alt="Accueil de la clinique : comptoir en bois clair devant une arche peinte en bleu-vert, une lampe sur pied et un vase de branches d'olivier."
+          data-fr-alt="Accueil de la clinique : comptoir en bois clair devant une arche peinte en bleu-vert, une lampe sur pied et un vase de branches d'olivier."
+          data-ar-alt="استقبال العيادة: مكتب من خشب فاتح أمام قوس مطلي بالأزرق المخضر، ومصباح أرضي ومزهرية بأغصان الزيتون."
+        />
+      </div>
+      <div class="hero__shade" aria-hidden="true"></div>
+      <div class="hero__content container">
+        <p class="kicker kicker--light" data-hero data-fr="Clinique dentaire Nour · Fès" data-ar="عيادة النور لطب الأسنان · فاس">Clinique dentaire Nour · Fès</p>
+        <h1 class="hero__title" id="heroTitle">
+          <span class="hero__line" data-hero><span data-fr="La première visite ne fait pas mal." data-ar="الزيارة الأولى لا تؤلم.">La première visite ne fait pas mal.</span></span>
+          <span class="hero__line hero__line--em" data-hero><em data-fr="Elle tient en trente minutes." data-ar="ولا تستغرق أكثر من ثلاثين دقيقة.">Elle tient en trente minutes.</em></span>
+        </h1>
+        <p class="hero__lead" data-hero data-fr="Urgences le jour même. Devis écrit avant tout soin. Une équipe qui explique chaque étape, sans jargon." data-ar="الطوارئ في نفس اليوم. تقدير مكتوب قبل أي علاج. وفريق يشرح كل خطوة بعبارات واضحة.">Urgences le jour même. Devis écrit avant tout soin. Une équipe qui explique chaque étape, sans jargon.</p>
+        <div class="hero__cta" data-hero>
+          <a class="btn btn--clay" href="#rendez-vous" data-fr="Prendre rendez-vous" data-ar="احجز موعدك">Prendre rendez-vous</a>
+          <a class="btn btn--ghost" href="#sourire" data-fr="Essayer le simulateur" data-ar="جرّب محاكي الابتسامة">Essayer le simulateur</a>
+        </div>
+        <p class="hero__doc" data-hero data-fr="Dr Salma Bennani · Chirurgienne-dentiste" data-ar="الدكتورة سلمى بناني · طبيبة أسنان">Dr Salma Bennani · Chirurgienne-dentiste</p>
+      </div>
+    </section>
+
+    <!-- Bandeau de trois faits -->
+    <div class="facts" role="region" aria-label="Trois engagements" data-fr-aria="ثلاثة التزامات" data-ar-aria="ثلاثة التزامات">
+      <ul class="facts__list container">
+        <li class="fact" data-reveal-item>
+          <span class="fact__n" aria-hidden="true">01</span>
+          <div>
+            <p class="fact__title" data-fr="Urgences le jour même" data-ar="الطوارئ في نفس اليوم">Urgences le jour même</p>
+            <p class="fact__sub" data-fr="Douleur, dent cassée, abcès : appelez-nous pendant les heures d'ouverture." data-ar="ألم، سن مكسورة، خراج: اتصل بنا خلال أوقات العمل.">Douleur, dent cassée, abcès : appelez-nous pendant les heures d'ouverture.</p>
+          </div>
+        </li>
+        <li class="fact" data-reveal-item>
+          <span class="fact__n" aria-hidden="true">02</span>
+          <div>
+            <p class="fact__title" data-fr="Devis écrit avant tout soin" data-ar="تقدير مكتوب قبل أي علاج">Devis écrit avant tout soin</p>
+            <p class="fact__sub" data-fr="Vous savez ce que vous payez avant que le soin commence." data-ar="تعرف الثمن قبل أن يبدأ العلاج.">Vous savez ce que vous payez avant que le soin commence.</p>
+          </div>
+        </li>
+        <li class="fact" data-reveal-item>
+          <span class="fact__n" aria-hidden="true">03</span>
+          <div>
+            <p class="fact__title" data-fr="Paiement en plusieurs fois" data-ar="الدفع على أقساط">Paiement en plusieurs fois</p>
+            <p class="fact__sub" data-fr="Pour les traitements importants, en accord avec l'accueil." data-ar="للعلاجات الكبرى، بالاتفاق مع الاستقبال.">Pour les traitements importants, en accord avec l'accueil.</p>
+          </div>
+        </li>
+      </ul>
+    </div>
+
+    <!-- ===================================================== SOINS -->
+    <section class="soins section" id="soins" aria-labelledby="soinsTitle">
+      <div class="container soins__grid">
+        <header class="soins__head" data-reveal>
+          <p class="eyebrow"><span data-fr="01 — Soins" data-ar="01 — العلاجات">01 — Soins</span></p>
+          <h2 id="soinsTitle" data-fr="Six soins courants, expliqués simplement." data-ar="ستة علاجات أساسية، نشرحها ببساطة.">Six soins courants, expliqués simplement.</h2>
+          <p class="lead" data-fr="Chaque soin commence par un examen. Vous recevez un devis écrit avant qu'on touche à vos dents." data-ar="كل علاج يبدأ بالفحص. تتوصل بتقدير مكتوب قبل أن نلمس أسنانك.">Chaque soin commence par un examen. Vous recevez un devis écrit avant qu'on touche à vos dents.</p>
+          <p class="note" data-fr="Prix de démonstration, en dirhams, « à partir de ». Le montant exact figure sur le devis." data-ar="أسعار تجريبية بالدرهم، «انطلاقاً من». المبلغ الدقيق يظهر في التقدير.">Prix de démonstration, en dirhams, « à partir de ». Le montant exact figure sur le devis.</p>
+        </header>
+
+        <ul class="soins__list" data-reveal-group>
+          <li class="soin" data-reveal-item>
+            <span class="soin__icon" aria-hidden="true">
+              <svg viewBox="0 0 48 48" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" focusable="false"><circle cx="17" cy="17" r="8"/><path d="M22.8 22.8 37 37"/><path d="M13 14.5c2-2.5 5-3.5 7.5-3"/></svg>
+            </span>
+            <div class="soin__body">
+              <h3 class="soin__name" data-fr="Consultation et détartrage" data-ar="استشارة وتنظيف الجير">Consultation et détartrage</h3>
+              <p class="soin__desc" data-fr="Bilan complet, radio si besoin, nettoyage aux ultrasons." data-ar="فحص شامل، صورة شعاعية عند الحاجة، وتنظيف بالموجات فوق الصوتية.">Bilan complet, radio si besoin, nettoyage aux ultrasons.</p>
+              <p class="soin__meta"><span class="soin__price"><span class="soin__from" data-fr="à partir de" data-ar="انطلاقاً من">à partir de</span> <strong data-fr="250 DH" data-ar="250 درهماً">250 DH</strong></span><span class="soin__sep" aria-hidden="true"></span><span class="soin__time" data-fr="30 min" data-ar="30 دقيقة">30 min</span></p>
+            </div>
+          </li>
+          <li class="soin" data-reveal-item>
+            <span class="soin__icon" aria-hidden="true">
+              <svg viewBox="0 0 48 48" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M24 11.5C20.5 8.8 13.5 8.2 11.3 13.8 9.2 19.2 11.8 23.2 13.8 27 15.6 30.5 15.6 38 18.8 38 21.6 38 21.6 32.2 24 32.2 26.4 32.2 26.4 38 29.2 38 32.4 38 32.4 30.5 34.2 27 36.2 23.2 38.8 19.2 36.7 13.8 34.5 8.2 27.5 8.8 24 11.5Z"/><circle cx="18.5" cy="19" r="3"/><path d="M18.5 17.6v2.8M17.1 19h2.8"/></svg>
+            </span>
+            <div class="soin__body">
+              <h3 class="soin__name" data-fr="Composite esthétique" data-ar="حشوة تجميلية">Composite esthétique</h3>
+              <p class="soin__desc" data-fr="Une résine de la couleur de la dent. Une séance suffit souvent." data-ar="مادة بلون السن. جلسة واحدة تكفي في الغالب.">Une résine de la couleur de la dent. Une séance suffit souvent.</p>
+              <p class="soin__meta"><span class="soin__price"><span class="soin__from" data-fr="à partir de" data-ar="انطلاقاً من">à partir de</span> <strong data-fr="450 DH" data-ar="450 درهماً">450 DH</strong></span><span class="soin__sep" aria-hidden="true"></span><span class="soin__time" data-fr="45 min" data-ar="45 دقيقة">45 min</span></p>
+            </div>
+          </li>
+          <li class="soin" data-reveal-item>
+            <span class="soin__icon" aria-hidden="true">
+              <svg viewBox="0 0 48 48" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" focusable="false"><g transform="translate(3.4 6.5) scale(0.86)"><path d="M24 11.5C20.5 8.8 13.5 8.2 11.3 13.8 9.2 19.2 11.8 23.2 13.8 27 15.6 30.5 15.6 38 18.8 38 21.6 38 21.6 32.2 24 32.2 26.4 32.2 26.4 38 29.2 38 32.4 38 32.4 30.5 34.2 27 36.2 23.2 38.8 19.2 36.7 13.8 34.5 8.2 27.5 8.8 24 11.5Z"/></g><path d="M24 3v3.5M13.5 5.5l2 3M34.5 5.5l-2 3"/></svg>
+            </span>
+            <div class="soin__body">
+              <h3 class="soin__name" data-fr="Blanchiment dentaire" data-ar="تبييض الأسنان">Blanchiment dentaire</h3>
+              <p class="soin__desc" data-fr="Gels sur mesure à porter chez soi, avec une séance de contrôle au cabinet." data-ar="جلّ مخصص للاستعمال في المنزل، مع جلسة مراقبة في العيادة.">Gels sur mesure à porter chez soi, avec une séance de contrôle au cabinet.</p>
+              <p class="soin__meta"><span class="soin__price"><span class="soin__from" data-fr="à partir de" data-ar="انطلاقاً من">à partir de</span> <strong data-fr="1 900 DH" data-ar="1 900 درهم">1 900 DH</strong></span><span class="soin__sep" aria-hidden="true"></span><span class="soin__time" data-fr="2 séances" data-ar="جلستان">2 séances</span></p>
+            </div>
+          </li>
+          <li class="soin" data-reveal-item>
+            <span class="soin__icon" aria-hidden="true">
+              <svg viewBox="0 0 48 48" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M12.5 15.5 15.8 9.5 20 12.6 24 7.2 28 12.6 32.2 9.5 35.5 15.5"/><path d="M12.5 15.5c-1.6 4 .2 7.2 1.8 10.4 1.6 3.4 1.6 10.8 4.5 10.8 2.6 0 2.6-5.4 5.2-5.4s2.6 5.4 5.2 5.4c2.9 0 2.9-7.4 4.5-10.8 1.6-3.2 3.4-6.4 1.8-10.4"/></svg>
+            </span>
+            <div class="soin__body">
+              <h3 class="soin__name" data-fr="Couronne céramique" data-ar="تاج خزفي">Couronne céramique</h3>
+              <p class="soin__desc" data-fr="Reproduite à partir d'une empreinte optique, posée en deux visites." data-ar="يُصنع انطلاقاً من بصمة رقمية، ويُركّب في زيارتين.">Reproduite à partir d'une empreinte optique, posée en deux visites.</p>
+              <p class="soin__meta"><span class="soin__price"><span class="soin__from" data-fr="à partir de" data-ar="انطلاقاً من">à partir de</span> <strong data-fr="2 500 DH" data-ar="2 500 درهم">2 500 DH</strong></span><span class="soin__sep" aria-hidden="true"></span><span class="soin__time" data-fr="2 visites" data-ar="زيارتان">2 visites</span></p>
+            </div>
+          </li>
+          <li class="soin" data-reveal-item>
+            <span class="soin__icon" aria-hidden="true">
+              <svg viewBox="0 0 48 48" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" focusable="false"><g transform="translate(2.4 1) scale(0.9)"><path d="M24 11.5C20.5 8.8 13.5 8.2 11.3 13.8 9.2 19.2 11.8 23.2 13.8 27 15.6 30.5 15.6 38 18.8 38 21.6 38 21.6 32.2 24 32.2 26.4 32.2 26.4 38 29.2 38 32.4 38 32.4 30.5 34.2 27 36.2 23.2 38.8 19.2 36.7 13.8 34.5 8.2 27.5 8.8 24 11.5Z"/></g><path d="M24 17v12"/><path d="M19 32.5c0 3-.8 5.2-1.6 7M29 32.5c0 3 .8 5.2 1.6 7"/></svg>
+            </span>
+            <div class="soin__body">
+              <h3 class="soin__name" data-fr="Traitement de racine" data-ar="علاج جذور الأسنان">Traitement de racine</h3>
+              <p class="soin__desc" data-fr="Sous anesthésie locale. Une à deux séances selon la dent." data-ar="تحت تخدير موضعي. جلسة أو جلستان حسب السن.">Sous anesthésie locale. Une à deux séances selon la dent.</p>
+              <p class="soin__meta"><span class="soin__price"><span class="soin__from" data-fr="à partir de" data-ar="انطلاقاً من">à partir de</span> <strong data-fr="900 DH" data-ar="900 درهم">900 DH</strong></span><span class="soin__sep" aria-hidden="true"></span><span class="soin__time" data-fr="45 min à 1 h" data-ar="من 45 دقيقة إلى ساعة">45 min à 1 h</span></p>
+            </div>
+          </li>
+          <li class="soin" data-reveal-item>
+            <span class="soin__icon" aria-hidden="true">
+              <svg viewBox="0 0 48 48" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M17 10c2-2 12-2 14 0l-1 7H18l-1-7Z"/><path d="M21 17v20.5c0 2.6 6 2.6 6 0V17"/><path d="m21 22 6-1M21 27l6-1M21 32l6-1M22 36.5l4-.7"/></svg>
+            </span>
+            <div class="soin__body">
+              <h3 class="soin__name" data-fr="Implant dentaire" data-ar="زرع الأسنان">Implant dentaire</h3>
+              <p class="soin__desc" data-fr="Pose de la vis, cicatrisation, puis couronne. Plan et devis détaillés." data-ar="وضع اللولب، ثم الالتئام، ثم التاج. خطة وتقدير مفصّلان.">Pose de la vis, cicatrisation, puis couronne. Plan et devis détaillés.</p>
+              <p class="soin__meta"><span class="soin__price"><span class="soin__from" data-fr="à partir de" data-ar="انطلاقاً من">à partir de</span> <strong data-fr="6 500 DH" data-ar="6 500 درهم">6 500 DH</strong></span><span class="soin__sep" aria-hidden="true"></span><span class="soin__time" data-fr="3 à 4 visites" data-ar="من 3 إلى 4 زيارات">3 à 4 visites</span></p>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===================================================== VOTRE SOURIRE (SIMULATEUR) -->
+    <section class="smile" id="sourire" aria-labelledby="smileTitle">
+      <div class="smile-intro">
+        <div class="smile-intro__inner container">
+          <p class="eyebrow eyebrow--light" data-smile-step><span data-fr="02 — Votre sourire" data-ar="02 — ابتسامتك">02 — Votre sourire</span></p>
+          <h2 class="smile-intro__title" id="smileTitle">
+            <span class="smile-mask"><span class="smile-line" data-fr="Voyez le résultat" data-ar="شاهد النتيجة">Voyez le résultat</span></span>
+            <span class="smile-mask"><em class="smile-line" data-fr="sur votre visage." data-ar="على وجهك أنت.">sur votre visage.</em></span>
+          </h2>
+          <p class="smile-intro__lead" data-smile-step data-fr="Ajoutez une photo de face, souriez, puis réglez la force du blanchiment. Le calcul se fait dans votre navigateur." data-ar="أضف صورة أمامية، ابتسم، ثم اضبط درجة التبييض. يجري الحساب داخل متصفحك.">Ajoutez une photo de face, souriez, puis réglez la force du blanchiment. Le calcul se fait dans votre navigateur.</p>
+          <ol class="smile-steps" data-smile-step>
+            <li><span class="smile-steps__n" aria-hidden="true">01</span><span data-fr="Photo de face" data-ar="صورة أمامية">Photo de face</span></li>
+            <li><span class="smile-steps__n" aria-hidden="true">02</span><span data-fr="Réglez la force" data-ar="اضبط الدرجة">Réglez la force</span></li>
+            <li><span class="smile-steps__n" aria-hidden="true">03</span><span data-fr="Comparez avant / après" data-ar="قارن قبل وبعد">Comparez avant / après</span></li>
+          </ol>
+        </div>
+      </div>
+
+      <div class="smile-work container" id="simulateur">
+        <div class="sim" role="group" aria-labelledby="simTitle">
+          <div class="sim__controls">
+            <div class="sim__head">
+              <h3 class="sim__title" id="simTitle" data-fr="Le simulateur" data-ar="المحاكي">Le simulateur</h3>
+              <span class="sim__badge">
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="5" y="10.5" width="14" height="9.5" rx="2.5"/><path d="M8.5 10.5V8a3.5 3.5 0 0 1 7 0v2.5"/></svg>
+                <span data-fr="Sur votre appareil" data-ar="على جهازك">Sur votre appareil</span>
+              </span>
+            </div>
+
+            <label class="consent" for="consent">
+              <input type="checkbox" id="consent" />
+              <span data-fr="J'accepte que ma photo soit traitée dans mon navigateur pour cette simulation." data-ar="أوافق على معالجة صورتي داخل متصفحي لأجل هذه المحاكاة.">J'accepte que ma photo soit traitée dans mon navigateur pour cette simulation.</span>
+            </label>
+
+            <div class="sim__upload">
+              <input type="file" id="photoInput" class="visually-hidden" accept="image/jpeg,image/png,image/webp,image/heic,image/heif" tabindex="-1" aria-hidden="true" disabled />
+              <button type="button" class="btn btn--clay sim__add" id="addPhotoBtn" disabled>
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 16V5M7.5 9.2 12 4.8l4.5 4.4"/><path d="M4.5 15.5v2.2a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2v-2.2"/></svg>
+                <span data-fr="Ajouter ma photo" data-ar="أضف صورتي">Ajouter ma photo</span>
+              </button>
+              <button type="button" class="sim__demo-link" id="demoBtn" disabled data-fr="Pas de photo ? Essayer avec un visage de démonstration" data-ar="ليس لديك صورة؟ جرّب بوجه تجريبي">Pas de photo ? Essayer avec un visage de démonstration</button>
+            </div>
+
+            <p class="sim__privacy">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3.2 5 6v5.4c0 4.2 2.9 7.6 7 9.4 4.1-1.8 7-5.2 7-9.4V6l-7-2.8Z"/><path d="m8.8 12 2.3 2.3 4.2-4.6"/></svg>
+              <span data-fr="Votre photo reste sur votre appareil. Elle n'est ni envoyée, ni enregistrée." data-ar="صورتك تبقى على جهازك. لا تُرسل ولا تُحفظ.">Votre photo reste sur votre appareil. Elle n'est ni envoyée, ni enregistrée.</span>
+            </p>
+
+            <div class="sim__strength">
+              <div class="sim__strength-head">
+                <label for="strength" data-fr="Force de la simulation" data-ar="قوة المحاكاة">Force de la simulation</label>
+                <output id="strengthOut" for="strength">60 %</output>
+              </div>
+              <input type="range" id="strength" min="0" max="100" step="1" value="60" disabled />
+              <div class="sim__strength-ends" aria-hidden="true"><span data-fr="Naturel" data-ar="طبيعي">Naturel</span><span data-fr="Plus net" data-ar="أكثر وضوحاً">Plus net</span></div>
+            </div>
+
+            <button type="button" class="sim__clear" id="clearBtn" hidden>
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4.5 7h15M9.5 7V4.8h5V7M6.8 7l.9 12.4h8.6L17.2 7M10.2 10.5v5.6M13.8 10.5v5.6"/></svg>
+              <span data-fr="Supprimer ma photo" data-ar="حذف صورتي">Supprimer ma photo</span>
+            </button>
+          </div>
+
+          <div class="sim__stage-col">
+            <p class="sim__disclaimer sim__disclaimer--above" data-fr="Simulation indicative, elle ne remplace pas un diagnostic. Le résultat réel dépend de l'examen clinique." data-ar="محاكاة إرشادية لا تغني عن التشخيص. النتيجة الحقيقية تتوقف على الفحص السريري.">Simulation indicative, elle ne remplace pas un diagnostic. Le résultat réel dépend de l'examen clinique.</p>
+
+            <div class="sim__stage" id="stage" dir="ltr">
+              <div class="sim__state" id="stateIdle">
+                <svg viewBox="0 0 48 48" width="40" height="40" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="7" y="11" width="34" height="26" rx="5"/><circle cx="24" cy="24" r="6"/><path d="M31 16.5h2"/></svg>
+                <p class="sim__state-title" data-fr="Ajoutez une photo pour commencer." data-ar="أضف صورة للبدء.">Ajoutez une photo pour commencer.</p>
+                <p class="sim__state-hint" data-fr="Photo de face, sourire visible, lumière de face." data-ar="صورة أمامية، ابتسامة واضحة، وإضاءة من الأمام.">Photo de face, sourire visible, lumière de face.</p>
+              </div>
+              <div class="sim__state sim__state--loading" id="stateLoading" hidden>
+                <span class="sim__spinner" aria-hidden="true"></span>
+                <p class="sim__state-title" id="loadingText" data-fr="Lecture de la photo…" data-ar="جارٍ قراءة الصورة…">Lecture de la photo…</p>
+              </div>
+              <div class="sim__state sim__state--error" id="stateError" hidden>
+                <svg viewBox="0 0 48 48" width="40" height="40" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="24" cy="24" r="18"/><path d="M24 15v11M24 32.5v.5"/></svg>
+                <p class="sim__state-title" id="errorText" role="alert"></p>
+                <button type="button" class="btn btn--clay" id="errorDemoBtn" disabled data-fr="Essayer avec un visage de démonstration" data-ar="جرّب بوجه تجريبي">Essayer avec un visage de démonstration</button>
+              </div>
+              <div class="sim__result" id="result" hidden>
+                <canvas id="beforeCanvas" aria-hidden="true"></canvas>
+                <canvas id="afterCanvas" aria-hidden="true"></canvas>
+                <span class="sim__tag sim__tag--before" data-fr="Avant" data-ar="قبل">Avant</span>
+                <span class="sim__tag sim__tag--after" data-fr="Après" data-ar="بعد">Après</span>
+                <div class="sim__handle" id="divider" role="slider" tabindex="0" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" aria-orientation="horizontal">
+                  <span class="sim__handle-line" aria-hidden="true"></span>
+                  <span class="sim__handle-knob" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="m9.5 8-4 4 4 4M14.5 8l4 4-4 4"/></svg>
+                  </span>
+                </div>
+              </div>
+            </div>
+
+            <p class="sim__sr visually-hidden" id="simSr" aria-live="polite"></p>
+            <p class="sim__disclaimer" data-fr="Simulation indicative, elle ne remplace pas un diagnostic. Le résultat réel dépend de l'examen clinique." data-ar="محاكاة إرشادية لا تغني عن التشخيص. النتيجة الحقيقية تتوقف على الفحص السريري.">Simulation indicative, elle ne remplace pas un diagnostic. Le résultat réel dépend de l'examen clinique.</p>
+
+            <div class="sim__actions" id="simActions" hidden>
+              <a class="btn btn--clay" id="simWa" href="#" target="_blank" rel="noopener" data-fr="Discuter de ce résultat avec la clinique" data-ar="ناقش هذه النتيجة مع العيادة">Discuter de ce résultat avec la clinique</a>
+              <a class="btn btn--ghost-dark" href="#rendez-vous" data-fr="Prendre rendez-vous" data-ar="احجز موعدك">Prendre rendez-vous</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================== LA CLINIQUE -->
+    <section class="clinique section" id="clinique" aria-labelledby="cliniqueTitle">
+      <div class="container">
+        <div class="clinique__grid">
+          <div class="clinique__text" data-reveal>
+            <p class="eyebrow"><span data-fr="03 — La clinique" data-ar="03 — العيادة">03 — La clinique</span></p>
+            <h2 id="cliniqueTitle" data-fr="Un cabinet de quartier, tenu avec rigueur." data-ar="عيادة قريبة من الناس، تُدار بانتظام.">Un cabinet de quartier, tenu avec rigueur.</h2>
+            <blockquote class="clinique__quote">
+              <p data-fr="J'ai ouvert Nour avec une idée simple : prendre le temps d'expliquer. On regarde, on montre à l'écran, on écrit le plan. Vous décidez ensuite." data-ar="افتتحتُ عيادة النور بفكرة بسيطة: أن نمنح أنفسنا وقتاً للشرح. نفحص، ونعرض الصورة على الشاشة، ونكتب الخطة. ثم تقرر أنت.">J'ai ouvert Nour avec une idée simple : prendre le temps d'expliquer. On regarde, on montre à l'écran, on écrit le plan. Vous décidez ensuite.</p>
+              <footer class="clinique__sig" data-fr="Dr Salma Bennani, chirurgienne-dentiste" data-ar="الدكتورة سلمى بناني، طبيبة أسنان">Dr Salma Bennani, chirurgienne-dentiste</footer>
+            </blockquote>
+            <p class="clinique__p" data-fr="Nour est une clinique dentaire généraliste. Adultes, adolescents et enfants y reçoivent les soins courants : examens, caries, traitements de racine, couronnes, implants et esthétique du sourire. Deux salles de soins, un accueil séparé, et le même protocole d'hygiène pour chaque patient." data-ar="النور عيادة لطب الأسنان العام. يستقبل فيها الكبار والشباب والأطفال العلاجات الأساسية: الفحوصات، التسوسات، علاجات الجذور، التيجان الخزفية، الزرع، وتجميل الابتسامة. غرفتان للعلاج، وفضاء منفصل للاستقبال، ونفس بروتوكول النظافة لكل مريض.">Nour est une clinique dentaire généraliste. Adultes, adolescents et enfants y reçoivent les soins courants : examens, caries, traitements de racine, couronnes, implants et esthétique du sourire. Deux salles de soins, un accueil séparé, et le même protocole d'hygiène pour chaque patient.</p>
+            <p class="note" data-fr="Photo et équipement d'illustration (démonstration)." data-ar="الصورة والتجهيزات للتوضيح فقط (نسخة تجريبية).">Photo et équipement d'illustration (démonstration).</p>
+          </div>
+
+          <div class="clinique__photos" data-reveal-group>
+            <figure class="ph ph--room" data-reveal-item>
+              <img src="/images/salle-de-soins-1248.webp" srcset="/images/salle-de-soins-800.webp 800w, /images/salle-de-soins-1248.webp 1248w" sizes="(min-width: 1024px) 52vw, 100vw" width="1248" height="832" loading="lazy" decoding="async" alt="Salle de soins : fauteuil vert sauge, lampe articulée et fenêtre ouverte sur un olivier." data-fr-alt="Salle de soins : fauteuil vert sauge, lampe articulée et fenêtre ouverte sur un olivier." data-ar-alt="غرفة العلاج: كرسي أخضر، مصباح مفصلي، ونافذة تطل على شجرة زيتون." />
+              <figcaption data-fr="La salle de soins." data-ar="غرفة العلاج.">La salle de soins.</figcaption>
+            </figure>
+            <figure class="ph ph--portrait" data-reveal-item>
+              <img src="/images/dr-salma-bennani-880.webp" srcset="/images/dr-salma-bennani-600.webp 600w, /images/dr-salma-bennani-880.webp 880w" sizes="(min-width: 1024px) 22vw, 55vw" width="880" height="1184" loading="lazy" decoding="async" alt="Portrait du Dr Salma Bennani en tenue verte, bras croisés, dans une salle de soins." data-fr-alt="Portrait du Dr Salma Bennani en tenue verte, bras croisés, dans une salle de soins." data-ar-alt="صورة الدكتورة سلمى بناني ببدلة خضراء، ذراعاها متقاطعتان، داخل غرفة علاج." />
+              <figcaption data-fr="Dr Salma Bennani." data-ar="الدكتورة سلمى بناني.">Dr Salma Bennani.</figcaption>
+            </figure>
+            <figure class="ph ph--detail" data-reveal-item>
+              <img src="/images/clinique-reception-800.webp" width="800" height="533" loading="lazy" decoding="async" alt="Détail de l'accueil : arche bleu-vert, vase en terre cuite et branches d'olivier." data-fr-alt="Détail de l'accueil : arche bleu-vert, vase en terre cuite et branches d'olivier." data-ar-alt="تفصيل من الاستقبال: قوس بلون أزرق مخضرّ، مزهرية من الفخار وأغصان زيتون." />
+              <figcaption data-fr="L'accueil, à Fès." data-ar="الاستقبال، بفاس.">L'accueil, à Fès.</figcaption>
+            </figure>
+          </div>
+        </div>
+
+        <div class="clinique__below" data-reveal-group>
+          <div class="equip" data-reveal-item>
+            <h3 class="clinique__h3" data-fr="Équipement" data-ar="التجهيزات">Équipement</h3>
+            <ul class="equip__list">
+              <li data-fr="Fauteuil ergonomique, réglé pour chaque patient" data-ar="كرسي مريح يُضبط حسب كل مريض">Fauteuil ergonomique, réglé pour chaque patient</li>
+              <li data-fr="Lampe LED sans ombre" data-ar="مصباح LED بدون ظلال">Lampe LED sans ombre</li>
+              <li data-fr="Capteur intra-oral pour les radios" data-ar="مستشعر داخل الفم للأشعة">Capteur intra-oral pour les radios</li>
+              <li data-fr="Autoclave de classe B, cycle tracé" data-ar="جهاز تعقيم من الصنف B بدورة مُسجَّلة">Autoclave de classe B, cycle tracé</li>
+            </ul>
+          </div>
+
+          <div class="process">
+            <h3 class="clinique__h3" data-fr="Stérilisation, étape par étape" data-ar="التعقيم خطوة بخطوة">Stérilisation, étape par étape</h3>
+            <ol class="process__list">
+              <li class="process__item" data-reveal-item>
+                <span class="process__n" aria-hidden="true">01</span>
+                <h4 data-fr="Nettoyage" data-ar="التنظيف">Nettoyage</h4>
+                <p data-fr="Brossage et bain à ultrasons dès la fin du soin." data-ar="فرك وحوض بالموجات فوق الصوتية فور انتهاء العلاج.">Brossage et bain à ultrasons dès la fin du soin.</p>
+              </li>
+              <li class="process__item" data-reveal-item>
+                <span class="process__n" aria-hidden="true">02</span>
+                <h4 data-fr="Conditionnement" data-ar="التغليف">Conditionnement</h4>
+                <p data-fr="Séchage, contrôle et sachet scellé, instrument par instrument." data-ar="تجفيف ومراقبة وكيس محكم، أداةً بأداة.">Séchage, contrôle et sachet scellé, instrument par instrument.</p>
+              </li>
+              <li class="process__item" data-reveal-item>
+                <span class="process__n" aria-hidden="true">03</span>
+                <h4 data-fr="Autoclave" data-ar="جهاز التعقيم">Autoclave</h4>
+                <p data-fr="Cycle de classe B à 134 °C, enregistré par lot." data-ar="دورة من الصنف B عند 134 درجة، تُسجَّل لكل دفعة.">Cycle de classe B à 134 °C, enregistré par lot.</p>
+              </li>
+              <li class="process__item" data-reveal-item>
+                <span class="process__n" aria-hidden="true">04</span>
+                <h4 data-fr="Stockage" data-ar="التخزين">Stockage</h4>
+                <p data-fr="Les sachets restent fermés dans une armoire dédiée." data-ar="تبقى الأكياس محكمة في خزانة مخصصة.">Les sachets restent fermés dans une armoire dédiée.</p>
+              </li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================== LE PREMIER RENDEZ-VOUS -->
+    <section class="parcours section" aria-labelledby="parcoursTitle">
+      <div class="container">
+        <header class="parcours__head" data-reveal>
+          <p class="eyebrow"><span data-fr="04 — Le premier rendez-vous" data-ar="04 — الموعد الأول">04 — Le premier rendez-vous</span></p>
+          <h2 id="parcoursTitle" data-fr="Trente minutes pour savoir où vous en êtes." data-ar="ثلاثون دقيقة لتعرف حالة أسنانك.">Trente minutes pour savoir où vous en êtes.</h2>
+          <p class="lead" data-fr="Pas de soin surprise. Voici comment se déroule une première visite." data-ar="لا علاج من دون علمك. هكذا تجري الزيارة الأولى.">Pas de soin surprise. Voici comment se déroule une première visite.</p>
+        </header>
+
+        <div class="steps">
+          <span class="steps__line" aria-hidden="true"></span>
+          <ol class="steps__list" data-reveal-group>
+            <li class="step" data-reveal-item>
+              <span class="step__dot" aria-hidden="true">01</span>
+              <p class="step__time" data-fr="5 minutes" data-ar="5 دقائق">5 minutes</p>
+              <h3 data-fr="Vous arrivez." data-ar="تصل إلى العيادة.">Vous arrivez.</h3>
+              <p data-fr="L'accueil vous installe et vous fait remplir une fiche courte : antécédents, médicaments, douleurs. Une radio est prise si besoin." data-ar="يستقبلك فريق الاستقبال ويعطيك بطاقة قصيرة: تاريخك الصحي، الأدوية، الآلام. وتُؤخذ صورة شعاعية عند الحاجة.">L'accueil vous installe et vous fait remplir une fiche courte : antécédents, médicaments, douleurs. Une radio est prise si besoin.</p>
+            </li>
+            <li class="step" data-reveal-item>
+              <span class="step__dot" aria-hidden="true">02</span>
+              <p class="step__time" data-fr="20 minutes" data-ar="20 دقيقة">20 minutes</p>
+              <h3 data-fr="On regarde, puis on explique." data-ar="نفحص، ثم نشرح.">On regarde, puis on explique.</h3>
+              <p data-fr="L'examen se fait à la lampe et à la caméra intra-orale. Vos dents s'affichent à l'écran. Vous posez vos questions ; on répond sans jargon et on montre ce qu'on voit." data-ar="يجري الفحص بالمصباح وكاميرا داخل الفم. تظهر أسنانك على الشاشة. تسأل ونحن نجيب بعبارات واضحة، ونشرح ما نراه.">L'examen se fait à la lampe et à la caméra intra-orale. Vos dents s'affichent à l'écran. Vous posez vos questions ; on répond sans jargon et on montre ce qu'on voit.</p>
+            </li>
+            <li class="step" data-reveal-item>
+              <span class="step__dot" aria-hidden="true">03</span>
+              <p class="step__time" data-fr="5 minutes" data-ar="5 دقائق">5 minutes</p>
+              <h3 data-fr="Vous repartez avec un plan et un devis." data-ar="تخرج بخطة وتقدير.">Vous repartez avec un plan et un devis.</h3>
+              <p data-fr="Un plan écrit liste les soins, leur ordre et leur prix. Rien ne commence sans votre accord. Le devis reste valable un mois." data-ar="خطة مكتوبة تسرد العلاجات وترتيبها وثمن كل واحد. لا نبدأ شيئاً من دون موافقتك. ويبقى التقدير صالحاً لمدة شهر.">Un plan écrit liste les soins, leur ordre et leur prix. Rien ne commence sans votre accord. Le devis reste valable un mois.</p>
+            </li>
+          </ol>
+        </div>
+
+        <p class="parcours__note" data-reveal><span class="parcours__note-label" data-fr="À apporter" data-ar="أحضر معك">À apporter</span> <span data-fr="Pièce d'identité, carte de mutuelle, liste de vos médicaments, radios récentes si vous en avez." data-ar="بطاقة التعريف، بطاقة التأمين، لائحة أدويتك، وأي صورة شعاعية حديثة إن توفرت.">Pièce d'identité, carte de mutuelle, liste de vos médicaments, radios récentes si vous en avez.</span></p>
+      </div>
+    </section>
+
+    <!-- ===================================================== INFOS PRATIQUES -->
+    <section class="infos section" id="infos" aria-labelledby="infosTitle">
+      <div class="container">
+        <header class="section-head" data-reveal>
+          <p class="eyebrow"><span data-fr="05 — Infos pratiques" data-ar="05 — معلومات عملية">05 — Infos pratiques</span></p>
+          <h2 id="infosTitle" data-fr="Où nous trouver, quand passer, comment payer." data-ar="أين تجدنا، متى تأتي، وكيف تدفع.">Où nous trouver, quand passer, comment payer.</h2>
+        </header>
+
+        <div class="infos__grid">
+          <dl class="infos__list" data-reveal-group>
+            <div class="info" data-reveal-item>
+              <dt data-fr="Adresse" data-ar="العنوان">Adresse</dt>
+              <dd>
+                <p class="info__main" data-fr="Fès, Maroc" data-ar="فاس، المغرب">Fès, Maroc</p>
+                <p class="info__sub" data-fr="L'adresse exacte vous est envoyée à la confirmation du rendez-vous." data-ar="نرسل لك العنوان الدقيق عند تأكيد الموعد.">L'adresse exacte vous est envoyée à la confirmation du rendez-vous.</p>
+              </dd>
+            </div>
+            <div class="info" data-reveal-item>
+              <dt data-fr="Horaires" data-ar="أوقات العمل">Horaires</dt>
+              <dd>
+                <ul class="hours">
+                  <li><span data-fr="Lundi – Vendredi" data-ar="الاثنين – الجمعة">Lundi – Vendredi</span><span class="hours__t" dir="ltr">09:00 – 19:00</span></li>
+                  <li><span data-fr="Samedi" data-ar="السبت">Samedi</span><span class="hours__t" dir="ltr">09:00 – 14:00</span></li>
+                  <li><span data-fr="Dimanche" data-ar="الأحد">Dimanche</span><span class="hours__t" data-fr="Urgences par téléphone" data-ar="الطوارئ عبر الهاتف">Urgences par téléphone</span></li>
+                </ul>
+              </dd>
+            </div>
+            <div class="info" data-reveal-item>
+              <dt data-fr="Téléphone" data-ar="الهاتف">Téléphone</dt>
+              <dd>
+                <a class="info__link" href="tel:+212600000000" dir="ltr">+212 600 000 000</a>
+                <p class="info__sub" data-fr="Pendant les heures d'ouverture." data-ar="خلال أوقات العمل.">Pendant les heures d'ouverture.</p>
+              </dd>
+            </div>
+            <div class="info" data-reveal-item>
+              <dt>WhatsApp</dt>
+              <dd>
+                <a class="info__link" id="infosWa" href="https://wa.me/212600000000" target="_blank" rel="noopener" data-fr="Écrire à la clinique" data-ar="راسل العيادة">Écrire à la clinique</a>
+                <p class="info__sub" data-fr="Réponse pendant les heures d'ouverture." data-ar="نجيب خلال أوقات العمل.">Réponse pendant les heures d'ouverture.</p>
+              </dd>
+            </div>
+            <div class="info" data-reveal-item>
+              <dt data-fr="Paiement" data-ar="الدفع">Paiement</dt>
+              <dd>
+                <p class="info__main info__main--sm" data-fr="Espèces, carte bancaire ou virement." data-ar="نقداً، ببطاقة بنكية، أو بتحويل.">Espèces, carte bancaire ou virement.</p>
+                <p class="info__sub" data-fr="Plusieurs fois pour les traitements importants." data-ar="على أقساط للعلاجات الكبرى.">Plusieurs fois pour les traitements importants.</p>
+              </dd>
+            </div>
+            <div class="info" data-reveal-item>
+              <dt data-fr="Stationnement" data-ar="الوقوف">Stationnement</dt>
+              <dd>
+                <p class="info__main info__main--sm" data-fr="Des places sont disponibles dans les rues autour de la clinique." data-ar="أماكن متوفرة في الشوارع المحيطة بالعيادة.">Des places sont disponibles dans les rues autour de la clinique.</p>
+              </dd>
+            </div>
+          </dl>
+
+          <figure class="map" data-reveal>
+            <div class="map__canvas">
+              <svg viewBox="0 0 640 480" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Carte de démonstration : Fès, Maroc. Aucune rue réelle n'est représentée." data-fr-aria="Carte de démonstration : Fès, Maroc. Aucune rue réelle n'est représentée." data-ar-aria="خريطة تجريبية: فاس، المغرب. لا تظهر أي شوارع حقيقية.">
+                <rect width="640" height="480" fill="#e6dac4" />
+                <g fill="#dccdb2">
+                  <rect x="40" y="30" width="180" height="200" rx="10" />
+                  <rect x="260" y="30" width="230" height="120" rx="10" />
+                  <rect x="530" y="30" width="80" height="200" rx="10" />
+                  <rect x="40" y="290" width="150" height="150" rx="10" />
+                  <rect x="230" y="340" width="260" height="110" rx="10" />
+                  <rect x="530" y="380" width="80" height="70" rx="10" />
+                </g>
+                <g fill="none" stroke="#f6efe2" stroke-linecap="round">
+                  <path d="M0 255H640" stroke-width="16" />
+                  <path d="M240 0V480" stroke-width="12" />
+                  <path d="M510 0V480" stroke-width="10" />
+                  <path d="M0 82 640 62" stroke-width="7" />
+                  <path d="M0 176 240 160 510 172 640 156" stroke-width="7" />
+                  <path d="M0 322 240 312 510 330 640 318" stroke-width="7" />
+                  <path d="M108 0 122 255 104 480" stroke-width="6" />
+                  <path d="M372 172 366 255 380 480" stroke-width="6" />
+                  <path d="M0 452 640 436" stroke-width="5" />
+                </g>
+                <g fill="none" stroke="#d3c3a6" stroke-width="2" stroke-dasharray="3 7" stroke-linecap="round">
+                  <path d="M96 420C180 400 210 300 330 268S420 210 418 196" />
+                </g>
+                <circle cx="418" cy="196" r="34" fill="#0f4a46" opacity="0.12" />
+                <circle cx="418" cy="196" r="16" fill="#0f4a46" opacity="0.2" />
+              </svg>
+              <span class="map__pin" aria-hidden="true">
+                <svg viewBox="0 0 32 40" width="32" height="40" focusable="false"><path d="M16 1.5C8.2 1.5 2 7.7 2 15.4 2 25 16 38.5 16 38.5S30 25 30 15.4C30 7.7 23.8 1.5 16 1.5Z" fill="#0f4a46"/><circle cx="16" cy="15.4" r="5.4" fill="#fbf7ee"/></svg>
+              </span>
+              <span class="map__label"><span data-fr="Fès, Maroc" data-ar="فاس، المغرب">Fès, Maroc</span></span>
+              <span class="map__compass" aria-hidden="true"><span dir="ltr">N</span></span>
+            </div>
+            <figcaption data-fr="Carte de démonstration : aucune adresse réelle n'est indiquée." data-ar="خريطة تجريبية: لا يوجد عنوان حقيقي.">Carte de démonstration : aucune adresse réelle n'est indiquée.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================== FAQ -->
+    <section class="faq section" id="faq" aria-labelledby="faqTitle">
+      <div class="container faq__grid">
+        <header class="faq__head" data-reveal>
+          <p class="eyebrow"><span data-fr="06 — Questions fréquentes" data-ar="06 — أسئلة متكررة">06 — Questions fréquentes</span></p>
+          <h2 id="faqTitle" data-fr="Les questions qu'on nous pose le plus." data-ar="الأسئلة التي تصلنا أكثر من غيرها.">Les questions qu'on nous pose le plus.</h2>
+          <p class="lead" data-fr="Une autre question ? Écrivez-nous sur WhatsApp, on répond pendant les heures d'ouverture." data-ar="لديك سؤال آخر؟ راسلنا عبر واتساب، ونجيب خلال أوقات العمل.">Une autre question ? Écrivez-nous sur WhatsApp, on répond pendant les heures d'ouverture.</p>
+        </header>
+
+        <div class="faq__list" data-reveal-group>
+          <div class="faq__item" data-reveal-item>
+            <h3 class="faq__q">
+              <button class="faq__btn" type="button" id="faq-q1" aria-expanded="true" aria-controls="faq-a1"><span data-fr="Est-ce que ça fait mal ?" data-ar="هل يؤلم العلاج؟">Est-ce que ça fait mal ?</span><span class="faq__icon" aria-hidden="true"></span></button>
+            </h3>
+            <div class="faq__panel" id="faq-a1" role="region" aria-labelledby="faq-q1">
+              <p data-fr="Pas pendant un examen ni un détartrage. Pour les soins, on anesthésie la zone avant de commencer. La piqûre d'anesthésie est la seule partie que la plupart des patients sentent." data-ar="ليس أثناء الفحص ولا تنظيف الجير. أما العلاجات فنخدّر المنطقة قبل البدء. وخزة التخدير هي اللحظة الوحيدة التي يشعر بها معظم المرضى.">Pas pendant un examen ni un détartrage. Pour les soins, on anesthésie la zone avant de commencer. La piqûre d'anesthésie est la seule partie que la plupart des patients sentent.</p>
+            </div>
+          </div>
+          <div class="faq__item" data-reveal-item>
+            <h3 class="faq__q">
+              <button class="faq__btn" type="button" id="faq-q2" aria-expanded="false" aria-controls="faq-a2"><span data-fr="Combien de temps dure un rendez-vous ?" data-ar="كم تستغرق الجلسة؟">Combien de temps dure un rendez-vous ?</span><span class="faq__icon" aria-hidden="true"></span></button>
+            </h3>
+            <div class="faq__panel" id="faq-a2" role="region" aria-labelledby="faq-q2" hidden>
+              <p data-fr="Comptez 30 minutes pour un examen, 45 minutes à une heure pour un soin courant. La durée prévue est écrite sur votre devis." data-ar="احسب 30 دقيقة للفحص، ومن 45 دقيقة إلى ساعة لعلاج عادي. والمدة المتوقعة مكتوبة في التقدير.">Comptez 30 minutes pour un examen, 45 minutes à une heure pour un soin courant. La durée prévue est écrite sur votre devis.</p>
+            </div>
+          </div>
+          <div class="faq__item" data-reveal-item>
+            <h3 class="faq__q">
+              <button class="faq__btn" type="button" id="faq-q3" aria-expanded="false" aria-controls="faq-a3"><span data-fr="Travaillez-vous avec les mutuelles ?" data-ar="هل تقبلون ملفات التأمين التكميلي؟">Travaillez-vous avec les mutuelles ?</span><span class="faq__icon" aria-hidden="true"></span></button>
+            </h3>
+            <div class="faq__panel" id="faq-a3" role="region" aria-labelledby="faq-q3" hidden>
+              <p data-fr="Oui. Nous vous remettons une feuille de soins et un devis détaillé à envoyer à votre mutuelle. Pour un devis supérieur à 2 000 DH, demandez un accord préalable avant le soin." data-ar="نعم. نسلمك شهادة العلاج والتقدير المفصّل لإرسالهما إلى تأمينك التكميلي. وإذا تجاوز التقدير 2000 درهم، اطلب موافقة مسبقة قبل العلاج.">Oui. Nous vous remettons une feuille de soins et un devis détaillé à envoyer à votre mutuelle. Pour un devis supérieur à 2 000 DH, demandez un accord préalable avant le soin.</p>
+            </div>
+          </div>
+          <div class="faq__item" data-reveal-item>
+            <h3 class="faq__q">
+              <button class="faq__btn" type="button" id="faq-q4" aria-expanded="false" aria-controls="faq-a4"><span data-fr="Recevez-vous les enfants ?" data-ar="هل تستقبلون الأطفال؟">Recevez-vous les enfants ?</span><span class="faq__icon" aria-hidden="true"></span></button>
+            </h3>
+            <div class="faq__panel" id="faq-a4" role="region" aria-labelledby="faq-q4" hidden>
+              <p data-fr="Oui, à partir de 3 ans. Le premier rendez-vous est court : on montre les instruments, on compte les dents, et on ne soigne que si l'enfant est à l'aise." data-ar="نعم، ابتداءً من ثلاث سنوات. الموعد الأول قصير: نُري الطفل الأدوات، ونعدّ أسنانه، ولا نتدخل إلا إذا كان مرتاحاً.">Oui, à partir de 3 ans. Le premier rendez-vous est court : on montre les instruments, on compte les dents, et on ne soigne que si l'enfant est à l'aise.</p>
+            </div>
+          </div>
+          <div class="faq__item" data-reveal-item>
+            <h3 class="faq__q">
+              <button class="faq__btn" type="button" id="faq-q5" aria-expanded="false" aria-controls="faq-a5"><span data-fr="Que faire en cas d'urgence ?" data-ar="ماذا أفعل في حالة طارئة؟">Que faire en cas d'urgence ?</span><span class="faq__icon" aria-hidden="true"></span></button>
+            </h3>
+            <div class="faq__panel" id="faq-a5" role="region" aria-labelledby="faq-q5" hidden>
+              <p data-fr="Appelez le +212 600 000 000. Les urgences (dent cassée, abcès, douleur forte) sont prises le jour même pendant les heures d'ouverture. En dehors, laissez un message WhatsApp : on rappelle à l'ouverture." data-ar="اتصل بالرقم 212600000000+. الطوارئ (سن مكسورة، خراج، ألم شديد) تُستقبل في نفس اليوم خلال أوقات العمل. خارج أوقات العمل، اترك رسالة على واتساب وسنعاود الاتصال عند الافتتاح.">Appelez le +212 600 000 000. Les urgences (dent cassée, abcès, douleur forte) sont prises le jour même pendant les heures d'ouverture. En dehors, laissez un message WhatsApp : on rappelle à l'ouverture.</p>
+            </div>
+          </div>
+          <div class="faq__item" data-reveal-item>
+            <h3 class="faq__q">
+              <button class="faq__btn" type="button" id="faq-q6" aria-expanded="false" aria-controls="faq-a6"><span data-fr="Peut-on payer en plusieurs fois ?" data-ar="هل يمكن الدفع على أقساط؟">Peut-on payer en plusieurs fois ?</span><span class="faq__icon" aria-hidden="true"></span></button>
+            </h3>
+            <div class="faq__panel" id="faq-a6" role="region" aria-labelledby="faq-q6" hidden>
+              <p data-fr="Oui, pour les traitements au-dessus de 3 000 DH (couronnes, implants, orthodontie). La somme est répartie en trois échéances, en accord avec l'accueil." data-ar="نعم، للعلاجات التي تتجاوز 3000 درهم (التيجان الخزفية، الزرع، تقويم الأسنان). يُقسَّم المبلغ على ثلاثة أقساط، بالاتفاق مع الاستقبال.">Oui, pour les traitements au-dessus de 3 000 DH (couronnes, implants, orthodontie). La somme est répartie en trois échéances, en accord avec l'accueil.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================== RENDEZ-VOUS / CONTACT -->
+    <section class="rdv section" id="rendez-vous" aria-labelledby="rdvTitle">
+      <div class="container rdv__grid">
+        <div class="rdv__intro" data-reveal>
+          <p class="eyebrow"><span data-fr="07 — Rendez-vous" data-ar="07 — الموعد">07 — Rendez-vous</span></p>
+          <h2 id="rdvTitle" data-fr="Dites-nous ce qu'il vous faut." data-ar="أخبرنا بما تحتاجه.">Dites-nous ce qu'il vous faut.</h2>
+          <p class="lead" data-fr="Remplissez ce court formulaire. Le message part sur WhatsApp et l'accueil vous propose un créneau. Pour une urgence, appelez directement." data-ar="املأ هذه الاستمارة القصيرة. تُرسَل الرسالة عبر واتساب ويقترح عليك الاستقبال موعداً. وفي حالة طارئة، اتصل مباشرة.">Remplissez ce court formulaire. Le message part sur WhatsApp et l'accueil vous propose un créneau. Pour une urgence, appelez directement.</p>
+
+          <div class="rdv__call">
+            <p class="rdv__call-label" data-fr="Appeler la clinique" data-ar="اتصل بالعيادة">Appeler la clinique</p>
+            <a class="rdv__phone" href="tel:+212600000000" dir="ltr">+212 600 000 000</a>
+            <p class="rdv__call-sub" data-fr="Ouvert du lundi au samedi. Urgences le jour même pendant les heures d'ouverture." data-ar="مفتوح من الاثنين إلى السبت. الطوارئ في نفس اليوم خلال أوقات العمل.">Ouvert du lundi au samedi. Urgences le jour même pendant les heures d'ouverture.</p>
+          </div>
+
+          <a class="rdv__wa" id="rdvWaDirect" href="https://wa.me/212600000000" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 11.6a8 8 0 0 1-11.8 7L4 20l1.5-4A8 8 0 1 1 20 11.6Z"/></svg>
+            <span data-fr="Écrire sur WhatsApp" data-ar="راسلنا عبر واتساب">Écrire sur WhatsApp</span>
+          </a>
+        </div>
+
+        <form class="form" id="rdvForm" novalidate data-reveal>
+          <div class="field">
+            <label for="f-nom" data-fr="Nom" data-ar="الاسم">Nom</label>
+            <input id="f-nom" name="nom" type="text" autocomplete="name" placeholder="Votre nom" data-fr-ph="Votre nom" data-ar-ph="اسمك" aria-describedby="err-nom" />
+            <p class="field__err" id="err-nom" hidden></p>
+          </div>
+          <div class="field">
+            <label for="f-tel" data-fr="Téléphone" data-ar="الهاتف">Téléphone</label>
+            <input id="f-tel" name="tel" type="tel" inputmode="tel" autocomplete="tel" dir="ltr" placeholder="06 XX XX XX XX" data-fr-ph="06 XX XX XX XX" data-ar-ph="06 XX XX XX XX" aria-describedby="err-tel" />
+            <p class="field__err" id="err-tel" hidden></p>
+          </div>
+          <div class="field">
+            <label for="f-motif" data-fr="Motif" data-ar="سبب الزيارة">Motif</label>
+            <select id="f-motif" name="motif" aria-describedby="err-motif">
+              <option value="" data-fr="Choisir…" data-ar="اختر…">Choisir…</option>
+              <option value="consultation" data-fr="Consultation ou détartrage" data-ar="فحص أو تنظيف الجير">Consultation ou détartrage</option>
+              <option value="urgence" data-fr="Urgence dentaire" data-ar="حالة طارئة">Urgence dentaire</option>
+              <option value="esthetique" data-fr="Blanchiment ou esthétique" data-ar="تبييض أو تجميل">Blanchiment ou esthétique</option>
+              <option value="soin" data-fr="Couronne, racine ou implant" data-ar="تاج أو جذر أو زرع">Couronne, racine ou implant</option>
+              <option value="autre" data-fr="Autre" data-ar="أمر آخر">Autre</option>
+            </select>
+            <p class="field__err" id="err-motif" hidden></p>
+          </div>
+          <div class="field">
+            <label for="f-creneau" data-fr="Préférence de créneau" data-ar="الوقت المفضل">Préférence de créneau</label>
+            <select id="f-creneau" name="creneau" aria-describedby="err-creneau">
+              <option value="" data-fr="Choisir…" data-ar="اختر…">Choisir…</option>
+              <option value="matin" data-fr="Matin (09:00 – 12:00)" data-ar="صباحاً (09:00 – 12:00)">Matin (09:00 – 12:00)</option>
+              <option value="apresmidi" data-fr="Après-midi (14:00 – 17:00)" data-ar="بعد الزوال (14:00 – 17:00)">Après-midi (14:00 – 17:00)</option>
+              <option value="soir" data-fr="Fin de journée (17:00 – 19:00)" data-ar="آخر النهار (17:00 – 19:00)">Fin de journée (17:00 – 19:00)</option>
+              <option value="peu-importe" data-fr="Peu importe" data-ar="أي وقت">Peu importe</option>
+            </select>
+            <p class="field__err" id="err-creneau" hidden></p>
+          </div>
+
+          <div class="form__preview">
+            <p class="form__preview-label" data-fr="Message envoyé sur WhatsApp" data-ar="الرسالة التي ستُرسَل عبر واتساب">Message envoyé sur WhatsApp</p>
+            <p class="form__preview-text" id="waPreview" dir="auto"></p>
+          </div>
+
+          <button class="btn btn--teal form__submit" type="submit" data-fr="Envoyer sur WhatsApp" data-ar="أرسل عبر واتساب">Envoyer sur WhatsApp</button>
+          <p class="form__status" id="formStatus" role="status" hidden></p>
+          <p class="form__fallback" id="formFallback" hidden><a id="formFallbackLink" href="https://wa.me/212600000000" target="_blank" rel="noopener" data-fr="Ouvrir WhatsApp" data-ar="افتح واتساب">Ouvrir WhatsApp</a></p>
+          <p class="form__note" data-fr="Ce formulaire n'enregistre rien sur le site. Il prépare seulement votre message WhatsApp." data-ar="هذه الاستمارة لا تحفظ شيئاً في الموقع. إنها تهيّئ رسالتك على واتساب فقط.">Ce formulaire n'enregistre rien sur le site. Il prépare seulement votre message WhatsApp.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================================================== PIED DE PAGE -->
+  <footer class="footer" aria-labelledby="footTitle">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <p class="footer__word" id="footTitle" dir="ltr">Nour<span class="brand__dot" aria-hidden="true"></span></p>
+        <p class="footer__tag" data-fr="Clinique dentaire — Fès, Maroc" data-ar="عيادة أسنان — فاس، المغرب">Clinique dentaire — Fès, Maroc</p>
+      </div>
+      <nav class="footer__nav" aria-label="Liens de pied de page" data-fr-aria="Liens de pied de page" data-ar-aria="روابط أسفل الصفحة">
+        <a href="#soins" data-fr="Soins" data-ar="العلاجات">Soins</a>
+        <a href="#sourire" data-fr="Sourire" data-ar="ابتسامتك">Sourire</a>
+        <a href="#clinique" data-fr="La clinique" data-ar="العيادة">La clinique</a>
+        <a href="#infos" data-fr="Infos" data-ar="معلومات">Infos</a>
+        <a href="#rendez-vous" data-fr="Contact" data-ar="الاتصال">Contact</a>
+      </nav>
+      <div class="footer__contact">
+        <a href="tel:+212600000000" dir="ltr">+212 600 000 000</a>
+        <p data-fr="Lun – Ven : 09:00 – 19:00 · Sam : 09:00 – 14:00" data-ar="الاثنين – الجمعة: 09:00 – 19:00 · السبت: 09:00 – 14:00">Lun – Ven : 09:00 – 19:00 · Sam : 09:00 – 14:00</p>
+      </div>
+    </div>
+    <div class="container footer__bottom">
+      <p>© 2026 Clinique Dentaire Nour</p>
+      <p class="footer__credit">
+        <img src="/images/weblik-logo.png" alt="Web Lik" width="20" height="20" loading="lazy" />
+        <span>Template <strong>Web Lik</strong></span>
+        <span class="footer__sep" aria-hidden="true">·</span>
+        <span data-fr="Site de démonstration" data-ar="موقع تجريبي">Site de démonstration</span>
+      </p>
+      <p data-fr="Aucune donnée réelle : nom, prix et photos sont fictifs." data-ar="لا بيانات حقيقية: الأسماء والأسعار والصور تخيلية.">Aucune donnée réelle : nom, prix et photos sont fictifs.</p>
+    </div>
+  </footer>
+
+  <!-- Pastille agence : élément fixe indépendant, jamais fusionné avec le pied de page -->
+  <a
+    class="lik-pill"
+    id="likPill"
+    href="https://wa.me/212619529213?text=Bonjour%20Web%20Lik%2C%20j%27ai%20vu%20la%20maquette%20Clinique%20Dentaire%20Nour%20et%20je%20veux%20un%20site%20comme%20%C3%A7a."
+    target="_blank"
+    rel="noopener"
+  >
+    <span class="lik-pill__dot" aria-hidden="true"></span>
+    <span data-fr="Tu veux un site comme ça ?" data-ar="هل تريد موقعاً مثل هذا؟">Tu veux un site comme ça ?</span>
+    <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7M9 7h8v8"/></svg>
+  </a>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
